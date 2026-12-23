@@ -1,6 +1,6 @@
 # Boodoo Angular Starter
 
-Official Angular 19 + TypeScript starter repository for **Boodoo Framework** (`boodoo@^1.4.5`).
+Official Angular 19 + TypeScript starter repository for **Boodoo Framework** (`boodoo@^1.4.6`).
 
 ## Quick Start
 
